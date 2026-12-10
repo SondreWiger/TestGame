@@ -259,7 +259,7 @@
       "pos": {
         "x": 29.8,
         "y": 0.2,
-        "z": 11.605134
+        "z": 11.758485
       },
       "vel": {
         "x": 0.0,
@@ -354,7 +354,7 @@
       "pos": {
         "x": -29.8,
         "y": 0.2,
-        "z": -18.22895
+        "z": -17.988625
       },
       "vel": {
         "x": 0.0,
@@ -580,6 +580,117 @@
       "enabled": true,
       "kind": {
         "Text": "// Runs once when you press Play\nfn on_start() {\n    print(\"Game started!\");\n    set(\"spawned\", 0.0);\n}\n\n// Runs every frame. dt = seconds since the last frame\nfn on_update(dt) {\n    // Make the mirror ball float\n    if exists(\"Mirror\") {\n        set_pos(\"Mirror\", 2.5, 1.2 + sin(time() * 2.0) * 0.5, -6.0);\n    }\n\n    // Hold R to spawn coloured balls\n    set(\"cooldown\", get(\"cooldown\", 0.0) - dt);\n    if key(\"R\") && get(\"cooldown\", 0.0) <= 0.0 {\n        let n = get(\"spawned\", 0.0) + 1.0;\n        set(\"spawned\", n);\n        let name = \"Ball \" + n;\n        spawn_sphere(name, cam_x(), cam_y() + 1.0, cam_z() - 4.0, 0.4);\n        set_color(name, rand(), rand(), rand());\n        set_glow(name, 0.3);\n        set(\"cooldown\", 0.25);\n    }\n}\n"
+      }
+    },
+    {
+      "name": "example",
+      "enabled": true,
+      "kind": {
+        "Text": "// Runs once when you press Play\nfn on_start() {\n    print(\"Game started!\");\n    set(\"spawned\", 0.0);\n}\n\n// Runs every frame. dt = seconds since the last frame\nfn on_update(dt) {\n    // Make the mirror ball float\n    if exists(\"Mirror\") {\n        set_pos(\"Mirror\", 2.5, 1.2 + sin(time() * 2.0) * 0.5, -6.0);\n    }\n\n    // Hold R to spawn coloured balls\n    set(\"cooldown\", get(\"cooldown\", 0.0) - dt);\n    if key(\"R\") && get(\"cooldown\", 0.0) <= 0.0 {\n        let n = get(\"spawned\", 0.0) + 1.0;\n        set(\"spawned\", n);\n        let name = \"Ball \" + n;\n        spawn_sphere(name, cam_x(), cam_y() + 1.0, cam_z() - 4.0, 0.4);\n        set_color(name, rand(), rand(), rand());\n        set_glow(name, 0.3);\n        set(\"cooldown\", 0.25);\n    }\n}\n"
+      }
+    },
+    {
+      "name": "graph",
+      "enabled": true,
+      "kind": {
+        "Graph": {
+          "nodes": [
+            {
+              "id": 0,
+              "kind": "OnUpdate",
+              "pos": [
+                20.0,
+                20.0
+              ],
+              "values": []
+            },
+            {
+              "id": 1,
+              "kind": "Move",
+              "pos": [
+                240.0,
+                20.0
+              ],
+              "values": [
+                "",
+                "Crate",
+                "0",
+                "0",
+                "0"
+              ]
+            },
+            {
+              "id": 2,
+              "kind": "Time",
+              "pos": [
+                20.0,
+                160.0
+              ],
+              "values": []
+            },
+            {
+              "id": 3,
+              "kind": "Sin",
+              "pos": [
+                20.0,
+                240.0
+              ],
+              "values": [
+                "0"
+              ]
+            },
+            {
+              "id": 4,
+              "kind": "OnKey",
+              "pos": [
+                480.0,
+                20.0
+              ],
+              "values": [
+                "P"
+              ]
+            },
+            {
+              "id": 5,
+              "kind": "Print",
+              "pos": [
+                480.0,
+                120.0
+              ],
+              "values": [
+                "",
+                "You pressed P!"
+              ]
+            }
+          ],
+          "links": [
+            {
+              "from": 0,
+              "out": 0,
+              "to": 1,
+              "inp": 0
+            },
+            {
+              "from": 2,
+              "out": 0,
+              "to": 3,
+              "inp": 0
+            },
+            {
+              "from": 3,
+              "out": 0,
+              "to": 1,
+              "inp": 2
+            },
+            {
+              "from": 4,
+              "out": 0,
+              "to": 5,
+              "inp": 0
+            }
+          ],
+          "next_id": 6
+        }
       }
     }
   ]
