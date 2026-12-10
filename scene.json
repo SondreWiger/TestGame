@@ -1,0 +1,311 @@
+{
+  "objects": [
+    {
+      "name": "Floor",
+      "shape": {
+        "Plane": {
+          "point": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "normal": {
+            "x": 0.0,
+            "y": 1.0,
+            "z": 0.0
+          }
+        }
+      },
+      "material": {
+        "color": {
+          "x": 0.9,
+          "y": 0.9,
+          "z": 0.9
+        },
+        "reflectivity": 0.2,
+        "checker": true,
+        "emissive": 0.0
+      },
+      "behavior": "None",
+      "collectible": false
+    },
+    {
+      "name": "Red Ball",
+      "shape": {
+        "Sphere": {
+          "center": {
+            "x": 0.0,
+            "y": 1.0,
+            "z": -5.0
+          },
+          "radius": 1.0
+        }
+      },
+      "material": {
+        "color": {
+          "x": 0.9,
+          "y": 0.2,
+          "z": 0.2
+        },
+        "reflectivity": 0.1,
+        "checker": false,
+        "emissive": 0.0
+      },
+      "behavior": {
+        "Bob": {
+          "height": 1.5,
+          "speed": 2.0
+        }
+      },
+      "collectible": false
+    },
+    {
+      "name": "Mirror",
+      "shape": {
+        "Sphere": {
+          "center": {
+            "x": 2.5,
+            "y": 1.0,
+            "z": -6.0
+          },
+          "radius": 1.0
+        }
+      },
+      "material": {
+        "color": {
+          "x": 0.9,
+          "y": 0.9,
+          "z": 0.9
+        },
+        "reflectivity": 0.8,
+        "checker": false,
+        "emissive": 0.0
+      },
+      "behavior": "None",
+      "collectible": false
+    },
+    {
+      "name": "Green Ball",
+      "shape": {
+        "Sphere": {
+          "center": {
+            "x": -2.5,
+            "y": 0.7,
+            "z": -4.0
+          },
+          "radius": 0.7
+        }
+      },
+      "material": {
+        "color": {
+          "x": 0.2,
+          "y": 0.8,
+          "z": 0.3
+        },
+        "reflectivity": 0.0,
+        "checker": false,
+        "emissive": 0.0
+      },
+      "behavior": {
+        "Orbit": {
+          "radius": 1.5,
+          "speed": 1.0
+        }
+      },
+      "collectible": false
+    },
+    {
+      "name": "Crate",
+      "shape": {
+        "Cuboid": {
+          "center": {
+            "x": -1.5,
+            "y": 0.5,
+            "z": -8.0
+          },
+          "size": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          }
+        }
+      },
+      "material": {
+        "color": {
+          "x": 0.6,
+          "y": 0.4,
+          "z": 0.2
+        },
+        "reflectivity": 0.0,
+        "checker": false,
+        "emissive": 0.0
+      },
+      "behavior": "None",
+      "collectible": false
+    },
+    {
+      "name": "Orb 1",
+      "shape": {
+        "Sphere": {
+          "center": {
+            "x": -4.0,
+            "y": 1.0,
+            "z": -10.0
+          },
+          "radius": 0.35
+        }
+      },
+      "material": {
+        "color": {
+          "x": 1.0,
+          "y": 0.85,
+          "z": 0.1
+        },
+        "reflectivity": 0.3,
+        "checker": false,
+        "emissive": 0.6
+      },
+      "behavior": {
+        "Bob": {
+          "height": 0.4,
+          "speed": 3.0
+        }
+      },
+      "collectible": true
+    },
+    {
+      "name": "Orb 2",
+      "shape": {
+        "Sphere": {
+          "center": {
+            "x": 0.0,
+            "y": 1.0,
+            "z": -10.0
+          },
+          "radius": 0.35
+        }
+      },
+      "material": {
+        "color": {
+          "x": 1.0,
+          "y": 0.85,
+          "z": 0.1
+        },
+        "reflectivity": 0.3,
+        "checker": false,
+        "emissive": 0.6
+      },
+      "behavior": {
+        "Bob": {
+          "height": 0.4,
+          "speed": 3.0
+        }
+      },
+      "collectible": true
+    },
+    {
+      "name": "Orb 3",
+      "shape": {
+        "Sphere": {
+          "center": {
+            "x": 4.0,
+            "y": 1.0,
+            "z": -10.0
+          },
+          "radius": 0.35
+        }
+      },
+      "material": {
+        "color": {
+          "x": 1.0,
+          "y": 0.85,
+          "z": 0.1
+        },
+        "reflectivity": 0.3,
+        "checker": false,
+        "emissive": 0.6
+      },
+      "behavior": {
+        "Bob": {
+          "height": 0.4,
+          "speed": 3.0
+        }
+      },
+      "collectible": true
+    }
+  ],
+  "lights": [
+    {
+      "position": {
+        "x": 5.0,
+        "y": 8.0,
+        "z": 0.0
+      },
+      "intensity": 0.9
+    }
+  ],
+  "bodies": [],
+  "env": {
+    "ambient": 0.35,
+    "dynamic_sky": true,
+    "sky_color": {
+      "x": 0.55,
+      "y": 0.7,
+      "z": 1.0
+    },
+    "ground_color": {
+      "x": 0.35,
+      "y": 0.3,
+      "z": 0.25
+    },
+    "ao_samples": 3,
+    "ao_radius": 1.0,
+    "ao_strength": 0.8,
+    "exposure": 1.0,
+    "sun_on": true,
+    "sun_elevation": 50.0,
+    "sun_azimuth": 30.0,
+    "sun_intensity": 1.0,
+    "sun_color": {
+      "x": 1.0,
+      "y": 0.95,
+      "z": 0.85
+    },
+    "day_cycle": false,
+    "cycle_speed": 10.0,
+    "panel_samples": 4,
+    "panels": []
+  },
+  "style": {
+    "shading": "Realistic",
+    "toon_bands": 3,
+    "rim": 0.0,
+    "specular": 1.0,
+    "outline": 0,
+    "outline_color": {
+      "x": 0.08,
+      "y": 0.06,
+      "z": 0.1
+    },
+    "outline_depth": 0.1,
+    "pixel_size": 1,
+    "posterize": 0,
+    "saturation": 1.0,
+    "contrast": 1.0,
+    "brightness": 1.0,
+    "tint": {
+      "x": 1.0,
+      "y": 1.0,
+      "z": 1.0
+    },
+    "vignette": 0.0,
+    "fog": 0.0,
+    "fog_from_sky": true,
+    "fog_color": {
+      "x": 0.7,
+      "y": 0.75,
+      "z": 0.85
+    }
+  },
+  "scripts": []
+}
