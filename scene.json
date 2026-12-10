@@ -234,16 +234,7 @@
       "collectible": true
     }
   ],
-  "lights": [
-    {
-      "position": {
-        "x": 5.0,
-        "y": 8.0,
-        "z": 0.0
-      },
-      "intensity": 0.9
-    }
-  ],
+  "lights": [],
   "bodies": [],
   "env": {
     "ambient": 0.35,
